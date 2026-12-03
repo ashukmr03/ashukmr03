@@ -1471,10 +1471,14 @@
     },
     {
       "date": "2026-12-02",
+      "level": 1
+    },
+    {
+      "date": "2026-12-03",
       "level": 0
     }
   ],
-  "total_active_days": 111,
-  "current_streak": 3,
+  "total_active_days": 112,
+  "current_streak": 4,
   "longest_streak": 32
 }
