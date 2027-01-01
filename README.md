@@ -16,4 +16,4 @@
 
 </div>### My Gittreely tree
 
-< src="https://raw.githubusercontent.com/ashukmr03/ashukmr03/gittreely-output/tree.svg"/>
+<img src="https://raw.githubusercontent.com/ashukmr03/ashukmr03/gittreely-output/tree.svg"/>
