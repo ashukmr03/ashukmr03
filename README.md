@@ -13,7 +13,3 @@
     <td valign="top"><img src="https://raw.githubusercontent.com/ashukmr03/ashukmr03/data/info-card.svg" width="490" /></td>
   </tr>
 </table>
-
-</div>### My Gittreely tree
-
-<img src="https://raw.githubusercontent.com/ashukmr03/ashukmr03/gittreely-output/tree.svg"/>
